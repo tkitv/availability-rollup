@@ -1,0 +1,2 @@
+- Tooling friction diagnosed (flatpak sandbox (pycharm)  and uv, switched to vs code)
+- first test red the green horray!
